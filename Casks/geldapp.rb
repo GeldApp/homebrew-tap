@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "geldapp" do
-  version "0.3.0"
-  sha256 "d5b1089642d18fa531368210b2685ed3a6e789fbf55e248966c7447f96b172bb"
+  version "0.4.0"
+  sha256 "d9095858a7e57233179a7bc42021578961b11253bf98517ad3416ace96efe7ae"
 
   url "https://github.com/GeldApp/GeldApp/releases/download/v#{version}/GeldApp-#{version}-macos-universal.dmg"
   name "GeldApp"
